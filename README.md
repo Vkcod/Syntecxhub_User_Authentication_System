@@ -111,8 +111,8 @@ POST /api/auth/signup
 ### Request Body
 
 {
-  "username": "vikas",
-  "email": "vikas@example.com",
+  "username": "john",
+  "email": "john@example.com",
   "password": "123456"
 }
 
@@ -123,8 +123,8 @@ POST /api/auth/signup
   "message": "User registered successfully",
   "data": {
     "id": "USER_ID",
-    "username": "vikas",
-    "email": "vikas@example.com"
+    "username": "john",
+    "email": "john@example.com"
   }
 }
 
@@ -143,7 +143,7 @@ POST /api/auth/login
 ### Request Body
 
 {
-  "email": "vikas@example.com",
+  "email": "john@example.com",
   "password": "123456"
 }
 
@@ -155,8 +155,8 @@ POST /api/auth/login
   "token": "YOUR_JWT_TOKEN",
   "data": {
     "id": "USER_ID",
-    "username": "vikas",
-    "email": "vikas@example.com"
+    "username": "john",
+    "email": "john@example.com"
   }
 }
 
@@ -190,8 +190,8 @@ Authorization: Bearer YOUR_JWT_TOKEN
   "message": "Protected profile accessed successfully",
   "data": {
     "_id": "USER_ID",
-    "username": "vikas",
-    "email": "vikas@example.com",
+    "username": "john",
+    "email": "john@example.com",
     "createdAt": "2026-05-14T00:00:00.000Z",
     "updatedAt": "2026-05-14T00:00:00.000Z"
   }
